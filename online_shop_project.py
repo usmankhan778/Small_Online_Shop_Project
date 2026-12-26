@@ -198,7 +198,7 @@ print()
 # --- MANUAL LOOP TO DISPLAY RESULTS ---
 # A for loop repeats code for each item
 print("Orders per city (detailed):")
-for city, count in orders_per_city.items():
+for city, count in orders_per_city.items():  #.items() returns both the key and value of a dictionary.
     print(f"  {city}: {count} order(s)")
 print()
 

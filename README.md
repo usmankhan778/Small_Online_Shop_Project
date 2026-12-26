@@ -251,7 +251,7 @@ After completing this project, you will be able to:
 - Present findings in a clear report
 - Explain your code to teachers and colleagues
 
-Good luck with your project! 🎓
+Good luck  🎓
 
 ---
 

@@ -1,5 +1,5 @@
 # Small Online Shop Orders Analysis System
-## Project No. 34: Python and Pandas Mini Project
+##  Python and Pandas Mini Project
 
 ---
 

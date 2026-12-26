@@ -318,7 +318,7 @@ while not input_valid:
             else:
                 print(f"[OK] Quantity accepted: {qty_input}")
                 break
-        except ValueError:
+        except ValueError: #is used to handle an error when the user enters an invalid value.It prevents the program from crashing.
             print("[ERROR] Please enter a valid number for quantity.")
     print()
 
@@ -338,12 +338,12 @@ while not input_valid:
 
     # Create a dictionary with the new order
     new_order = {
-        "order_id": df["order_id"].max() + 1,
+        "order_id": df["order_id"].max() + 1, #Adds 1 to the highest ID to generate the next ID.
         "city": city_input,
         "product": product_input,
         "qty": qty_input,
         "amount": amount_input,
-        "status": "Pending"
+        "status": "Pending" # Why Pending? Because the order is newly created and has not yet been delivered or returned.
     }
 
     print(f"New order created: {new_order}")

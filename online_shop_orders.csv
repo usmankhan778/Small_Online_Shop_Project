@@ -1,0 +1,21 @@
+order_id,city,product,qty,amount,status
+101,Timergara,Laptop,1,80000,Delivered
+102,Dir,Mouse,2,2000,Delivered
+103,Timergara,Keyboard,1,3500,Returned
+104,Malakand,Mobile,1,45000,Delivered
+105,Dir,Laptop,1,75000,Cancelled
+106,Timergara,Mouse,3,3000,Delivered
+107,Malakand,Keyboard,2,6000,Delivered
+108,Dir,Mobile,1,40000,Returned
+109,Timergara,Laptop,1,85000,Delivered
+110,Malakand,Mouse,2,2000,Cancelled
+111,Dir,Keyboard,1,3000,Delivered
+112,Timergara,Mobile,1,50000,Pending
+113,Malakand,Laptop,1,90000,Delivered
+114,Dir,Mouse,2,2500,Delivered
+115,Timergara,Keyboard,1,3500,Returned
+116,,Headphones,1,4500,Delivered
+117,Malakand,Mouse,two,1800,Delivered
+118,Dir,Power Bank,2,not available,Delivered
+119,Timergara,,1,12000,Pending
+120,Malakand,Mobile,0,30000,Delivered

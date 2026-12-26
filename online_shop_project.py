@@ -144,7 +144,7 @@ print()
 
 # Dictionary: Order counts by status
 orders_by_status_dict = {}
-for status in status_list:
+for status in status_list:  #this loop will first count the how many tie occured 1 city then in 2nd round 2nd city and so on
     count = len(df[df["status"] == status])
     orders_by_status_dict[status] = count
 
